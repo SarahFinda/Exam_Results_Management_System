@@ -2,7 +2,7 @@
 
 Courses: PROG211 Object-Oriented Programming 1 (Group Project) and DCOMP114 Database Systems (Final Project)
 University: Limkokwing University of Creative Technology, Sierra Leone
-Group members: _Andrew John Dyfan (905005589)_, _Mohamed Benjamin Bangura (90500)_, _Sarah Finda Squire (905005550)_, _Edward Bangura (905005249)_, _Mariam Dolly Mans Khanu (90500)
+Group members: _Andrew John Dyfan (905005589)_, _Mohamed Benjamin Bangura (905005880)_, _Sarah Finda Squire (905005550)_, _Edward Bangura (905005249)_, _Mariam Dolly Mans Khanu (905006011)
 Technology: Python 3, PyQt6 (GUI), PostgreSQL 14+ (database), psycopg2 (connection)
 Licence: MIT (open source, see `LICENSE`)
 
