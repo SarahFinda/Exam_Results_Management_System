@@ -1,0 +1,36 @@
+
+1. CONNECTION
+  PASS  Connected to PostgreSQL  PostgreSQL 16.15 (Ubuntu 16.15-0ubuntu0.24.04.1) on x86_64-pc-linux-gnu
+
+2. READ (SELECT from tables and views)
+  PASS  Read students from view vw_student_details  32 students
+  PASS  Read current exam timetable  10 exams
+        2027-01-18  PROG211   Main Hall
+        2027-01-19  DCOMP114  Examination Hall 2
+        2027-01-20  COMP217   Main Hall
+
+3. CREATE / UPDATE / DELETE (parameterised queries)
+  PASS  INSERT a student  new student_id = 905001033
+  PASS  UPDATE the student  1 row updated
+  PASS  DELETE the student  1 row deleted
+
+4. CONSTRAINT protection (bad data is refused)
+  PASS  Coursework above 40 refused  new row for relation "results" violates check constraint "results_cour
+
+5. FUNCTION
+  PASS  fn_student_gpa / fn_classification  student 905001001 CGPA = 3.53 (Second Class Upper)
+
+6. STORED PROCEDURE + TRIGGER
+  PASS  CALL sp_record_marks  NOTICE:  Marks saved for enrolment 167
+  PASS  Audit trigger logged the change  audit rows 1 -> 2
+  PASS  Published result is protected by trigger  Result 1 is published and cannot be changed
+
+7. TRANSACTION (all-or-nothing)
+  PASS  Second insert failed, so the first was rolled back  LUCT-ST-990 not saved
+
+8. LOGIN (password check)
+  PASS  Correct password accepted  team.work (Admin)
+  PASS  Wrong password rejected  
+
+RESULT: 14 passed, 0 failed
+
